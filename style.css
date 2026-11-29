@@ -1,0 +1,204 @@
+body{
+    font-family: 'Fira Sans', Arial, sans-serif;
+    background-image: url(Képek/back.jpg);
+    background-attachment: fixed;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #020024;
+    background: radial-gradient(circle, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul{
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    gap: 25px;
+    font-size: 1.4em;
+    margin-right: 20px;
+    font-family: 'Fira Sans', Arial, sans-serif;
+    text-transform: uppercase;
+}
+ nav ul li a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    display: inline-block;
+}
+
+nav ul li a:hover{
+    color: orange;
+    transition: 0.5s;
+    animation: legend 0.3s ease-out;
+    text-decoration: underline;
+}
+
+@keyframes legend {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+img{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 5px;
+    border: 5px solid blueviolet;
+}
+
+h1{
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: center;
+    font-size: 3em;
+    font-weight: bold;
+}
+
+div.container{
+    background-color: rgba(255, 255, 255, 0.6);
+    padding: 20px;
+}
+
+#bemutatkozas h2, #tanulmanyok h2, #nyelvismeret h2, #hobbik h2, #projektek h2{
+    font-weight: bold;
+    font-size: 1.8em;
+    margin-bottom: 30px;
+    margin-top: 25px;
+}
+
+#bemutatkozas p{
+    font-size: 1.2em
+}
+
+#tanulmanyok{
+    text-align: right;
+}
+
+table{
+    border: #020024 3px solid;
+    text-align: center;
+    margin-left: auto;
+    font-size: 1.2em;
+    margin-bottom: 50px;
+}
+
+th, td{
+    border: #020024 3px solid;
+    padding: 10px;
+}
+
+#nyelvismeret ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    flex-direction: column;
+}
+
+#nyelvismeret li{
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 160px;
+    padding: 20px;
+    border: 2px solid #020024;
+    border-radius: 10px;
+    background-color: rgb(0, 255, 179);
+    font-size: 1.4em;
+}
+
+#nyelvismeret li h3, #nyelvismeret li p{
+    margin: 0 0 8px;
+}
+
+#nyelvismeret li img{
+    align-self: flex-end;
+    height: 130px;
+    width: 130px;
+    border: 3px solid red;
+}
+
+#nyelvismeret li:hover{
+    background-color: rgba(255, 0, 0, 0.5);
+    transition: 0.5s;
+}
+
+#hobbik h2, #hobbik p{
+    text-align: right;
+}
+
+#hobbik p{
+    font-size: 1.3em;
+}
+
+#projektek p{
+    font-size: 1.3em;
+}
+
+footer.container{
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.6);
+    margin-top: 30px;
+    margin-bottom: 10px;
+    padding: 2px;
+    font-size: 0.9em;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 10px 0;
+        gap: 12px;
+        font-size: 1em;
+    }
+
+    #nyelvismeret ul {
+        flex-direction: column;
+    }
+
+    div.container {
+        padding: 12px;
+    }
+
+    table {
+        width: 100%;
+        display: block;
+        overflow-x: auto;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+}
+
+@media (max-width: 480px) {
+    nav img {
+        width: 60px;
+        height: 60px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
